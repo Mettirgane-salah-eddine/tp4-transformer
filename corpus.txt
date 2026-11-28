@@ -1,0 +1,7 @@
+L'intelligence artificielle transforme notre quotidien. Les réseaux de neurones apprennent à partir de grandes quantités de données. Le transformer est une architecture fondée sur l'attention. Il a été introduit en 2017 dans l'article Attention is all you need. Contrairement aux réseaux récurrents, il traite toute la séquence en parallèle. Chaque token peut ainsi tenir compte de son contexte.
+
+L'attention permet au modèle de choisir les informations importantes. On calcule des requêtes, des clés et des valeurs pour chaque position. Le produit scalaire entre requêtes et clés donne les poids d'attention. Plusieurs têtes d'attention apprennent des relations différentes. Le décodeur utilise un masque causal pour ne pas regarder le futur. Le masque garantit que la génération reste autorégressive.
+
+Les modèles préentraînés comme GPT et BERT ont révolutionné le traitement du langage. GPT génère du texte en prédisant le mot suivant. BERT masque des mots et utilise le contexte des deux côtés. Ces deux approches illustrent deux façons d'apprendre une représentation du langage. Les embeddings positionnels conservent l'ordre des tokens. La normalisation et les connexions résiduelles stabilisent l'entraînement.
+
+À Casablanca, les étudiants travaillent sur des projets d'apprentissage profond. Le professeur présente les exercices pendant la séance de TP. Les étudiants entraînent ensuite leurs modèles sur CPU. Les résultats sont discutés en fin de séance. La consommation électrique d'une maison peut être prédite à partir des dernières heures observées.
